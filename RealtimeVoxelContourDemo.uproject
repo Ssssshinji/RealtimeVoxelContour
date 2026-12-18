@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "Minimal demo for the RealtimeVoxelContour plugin.",
+	"Modules": [
+		{
+			"Name": "RealtimeVoxelContourDemo",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "RealtimeVoxelContour",
+			"Enabled": true
+		}
+	]
+}

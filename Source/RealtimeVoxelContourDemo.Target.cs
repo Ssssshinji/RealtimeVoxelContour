@@ -1,0 +1,14 @@
+using UnrealBuildTool;
+using System.Collections.Generic;
+
+public class RealtimeVoxelContourDemoTarget : TargetRules
+{
+	public RealtimeVoxelContourDemoTarget(TargetInfo Target) : base(Target)
+	{
+		Type = TargetType.Game;
+		DefaultBuildSettings = BuildSettingsVersion.Latest;
+		IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
+
+		ExtraModuleNames.Add("RealtimeVoxelContourDemo");
+	}
+}
